@@ -1,7 +1,7 @@
 {
   "version": 1,
   "releaseTag": "packs-latest",
-  "updatedAt": "2026-12-01T01:15:06.304Z",
+  "updatedAt": "2026-12-01T02:14:04.165Z",
   "packs": {
     "hokma": {
       "id": "hokma",
@@ -74,11 +74,11 @@
       "name": "성경대사전 (비전·아가페)",
       "description": "성경 용어·인명·지명 3,120개 표제어",
       "file": "bible-dict.zip",
-      "zipBytes": 3495034,
-      "rawBytes": 10240116,
+      "zipBytes": 3465990,
+      "rawBytes": 9814587,
       "fileCount": 1,
-      "hash": "129ca7964fab",
-      "updatedAt": "2026-11-30T23:59:12.366Z"
+      "hash": "09931abb19b6",
+      "updatedAt": "2026-12-01T02:14:04.165Z"
     }
   }
 }
