@@ -1,7 +1,7 @@
 {
   "version": 1,
   "releaseTag": "packs-latest",
-  "updatedAt": "2026-12-03T00:16:58.499Z",
+  "updatedAt": "2026-12-03T04:12:07.810Z",
   "packs": {
     "hokma": {
       "id": "hokma",
@@ -41,11 +41,11 @@
       "name": "그랜드 종합주석",
       "description": "전 66권 대규모 종합주석 (원문·강해·설교·관주 포함, 매일 자동 업데이트)",
       "file": "grand.zip",
-      "zipBytes": 98541664,
-      "rawBytes": 343867462,
+      "zipBytes": 98315503,
+      "rawBytes": 342689888,
       "fileCount": 66,
-      "hash": "cb16f81787d2",
-      "updatedAt": "2026-12-03T00:16:58.499Z"
+      "hash": "23dc064d8f27",
+      "updatedAt": "2026-12-03T04:12:07.810Z"
     },
     "spurgeon_psalms": {
       "id": "spurgeon_psalms",
